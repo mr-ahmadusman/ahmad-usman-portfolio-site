@@ -1,8 +1,25 @@
 
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { Download, Github, Linkedin, Mail } from 'lucide-react';
 
 const Hero = () => {
+  const [displayText, setDisplayText] = useState('');
+  const fullText = 'Ahmad Usman';
+  
+  useEffect(() => {
+    let currentIndex = 0;
+    const typingInterval = setInterval(() => {
+      if (currentIndex <= fullText.length) {
+        setDisplayText(fullText.slice(0, currentIndex));
+        currentIndex++;
+      } else {
+        clearInterval(typingInterval);
+      }
+    }, 150);
+
+    return () => clearInterval(typingInterval);
+  }, []);
+
   return (
     <section id="home" className="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 pt-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -10,8 +27,9 @@ const Hero = () => {
           {/* Left Side - Content */}
           <div className="order-2 lg:order-1 text-center lg:text-left">
             <div className="mb-8 animate-fade-in">
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold mb-4 bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent leading-tight">
-                Ahmad Usman
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold mb-4 bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent leading-tight min-h-[1.2em]">
+                {displayText}
+                <span className="animate-pulse">|</span>
               </h1>
               <h2 className="text-xl sm:text-2xl lg:text-3xl text-gray-700 dark:text-gray-300 mb-6 font-medium">
                 Web Developer

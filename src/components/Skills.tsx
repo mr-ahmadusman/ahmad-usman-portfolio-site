@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 
 const Skills = () => {
@@ -10,7 +9,6 @@ const Skills = () => {
     { name: 'ReactJS', percentage: 80, color: 'from-blue-500 via-cyan-500 to-teal-500' },
     { name: 'PHP/Laravel', percentage: 75, color: 'from-purple-500 via-pink-500 to-rose-500' },
     { name: 'MySQL', percentage: 70, color: 'from-green-500 via-emerald-500 to-teal-500' },
-    { name: 'Node.js', percentage: 65, color: 'from-green-600 via-lime-500 to-emerald-500' },
   ];
 
   useEffect(() => {

@@ -5,6 +5,7 @@ import Hero from '../components/Hero';
 import About from '../components/About';
 import Skills from '../components/Skills';
 import Projects from '../components/Projects';
+import Pricing from '../components/Pricing';
 import Education from '../components/Education';
 import Contact from '../components/Contact';
 import Footer from '../components/Footer';
@@ -45,6 +46,7 @@ const Index = () => {
                 <a href="#about" className="nav-link">About</a>
                 <a href="#skills" className="nav-link">Skills</a>
                 <a href="#projects" className="nav-link">Projects</a>
+                <a href="#pricing" className="nav-link">Pricing</a>
                 <a href="#education" className="nav-link">Education</a>
                 <a href="#contact" className="nav-link">Contact</a>
               </div>
@@ -65,6 +67,7 @@ const Index = () => {
         <About />
         <Skills />
         <Projects />
+        <Pricing />
         <Education />
         <Contact />
         <Footer />
