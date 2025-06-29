@@ -4,55 +4,67 @@ import { Download, Github, Linkedin, Mail } from 'lucide-react';
 
 const Hero = () => {
   return (
-    <section id="home" className="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-50 to-purple-50 dark:from-gray-900 dark:to-gray-800 pt-20">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center">
-          {/* Profile Photo */}
-          <div className="mb-8 animate-fade-in">
-            <div className="w-48 h-48 mx-auto rounded-full bg-gradient-to-r from-blue-400 to-purple-500 p-1 mb-6">
-              <div className="w-full h-full rounded-full bg-gray-300 dark:bg-gray-600 flex items-center justify-center text-6xl font-bold text-gray-600 dark:text-gray-300">
-                AU
+    <section id="home" className="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 pt-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid lg:grid-cols-2 gap-12 items-center">
+          {/* Left Side - Content */}
+          <div className="order-2 lg:order-1 text-center lg:text-left">
+            <div className="mb-8 animate-fade-in">
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold mb-4 bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent leading-tight">
+                Ahmad Usman
+              </h1>
+              <h2 className="text-xl sm:text-2xl lg:text-3xl text-gray-700 dark:text-gray-300 mb-6 font-medium">
+                Web Developer
+              </h2>
+              <p className="text-base sm:text-lg lg:text-xl text-gray-600 dark:text-gray-400 max-w-xl mx-auto lg:mx-0 leading-relaxed mb-8">
+                Passionate about building beautiful and functional websites with modern technologies and clean code.
+              </p>
+            </div>
+
+            {/* Action Buttons */}
+            <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-8 animate-fade-in" style={{ animationDelay: '0.2s' }}>
+              <button className="flex items-center gap-2 bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 text-white px-8 py-4 rounded-full hover:shadow-2xl hover:shadow-blue-500/25 transform hover:scale-105 transition-all duration-500 font-medium text-lg">
+                <Download className="w-5 h-5" />
+                Download CV
+              </button>
+              <div className="flex gap-4">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="social-icon">
+                  <Github className="w-6 h-6" />
+                </a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="social-icon">
+                  <Linkedin className="w-6 h-6" />
+                </a>
+                <a href="mailto:mr.ahmadusman2004@gmail.com" className="social-icon">
+                  <Mail className="w-6 h-6" />
+                </a>
               </div>
             </div>
           </div>
 
-          {/* Name and Title */}
-          <div className="mb-8 animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            <h1 className="text-5xl md:text-7xl font-bold mb-4 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-              Ahmad Usman
-            </h1>
-            <h2 className="text-2xl md:text-3xl text-gray-600 dark:text-gray-300 mb-4 font-medium">
-              Web Developer & Computer Science Student
-            </h2>
-            <p className="text-lg md:text-xl text-gray-500 dark:text-gray-400 max-w-2xl mx-auto leading-relaxed">
-              Passionate about building beautiful and functional websites.
-            </p>
-          </div>
-
-          {/* Action Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12 animate-fade-in" style={{ animationDelay: '0.4s' }}>
-            <button className="flex items-center gap-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white px-8 py-3 rounded-full hover:shadow-lg transform hover:scale-105 transition-all duration-300 font-medium">
-              <Download className="w-5 h-5" />
-              Download CV
-            </button>
-            <div className="flex gap-4">
-              <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="social-icon">
-                <Github className="w-5 h-5" />
-              </a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="social-icon">
-                <Linkedin className="w-5 h-5" />
-              </a>
-              <a href="mailto:mr.ahmadusman2004@gmail.com" className="social-icon">
-                <Mail className="w-5 h-5" />
-              </a>
+          {/* Right Side - Professional Image */}
+          <div className="order-1 lg:order-2 flex justify-center animate-fade-in" style={{ animationDelay: '0.4s' }}>
+            <div className="relative">
+              <div className="w-80 h-80 sm:w-96 sm:h-96 lg:w-[450px] lg:h-[450px] rounded-3xl overflow-hidden shadow-2xl shadow-blue-500/20 transform hover:scale-105 transition-all duration-700">
+                <img 
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop&crop=face" 
+                  alt="Ahmad Usman - Web Developer" 
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-blue-600/20 via-transparent to-transparent"></div>
+              </div>
+              
+              {/* Decorative Elements */}
+              <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full opacity-20 animate-pulse"></div>
+              <div className="absolute -bottom-4 -left-4 w-32 h-32 bg-gradient-to-r from-purple-500 to-indigo-500 rounded-full opacity-15 animate-pulse" style={{ animationDelay: '0.5s' }}></div>
+              <div className="absolute top-1/2 -left-8 w-16 h-16 bg-gradient-to-r from-indigo-500 to-blue-500 rounded-full opacity-25 animate-bounce" style={{ animationDelay: '1s' }}></div>
             </div>
           </div>
+        </div>
 
-          {/* Scroll Indicator */}
-          <div className="animate-bounce">
-            <div className="w-6 h-10 border-2 border-gray-400 dark:border-gray-500 rounded-full flex justify-center">
-              <div className="w-1 h-3 bg-gray-400 dark:bg-gray-500 rounded-full mt-2 animate-pulse"></div>
-            </div>
+        {/* Scroll Indicator */}
+        <div className="flex justify-center mt-16 animate-bounce">
+          <div className="w-6 h-10 border-2 border-gray-400 dark:border-gray-500 rounded-full flex justify-center">
+            <div className="w-1 h-3 bg-gradient-to-b from-blue-500 to-purple-500 rounded-full mt-2 animate-pulse"></div>
           </div>
         </div>
       </div>
