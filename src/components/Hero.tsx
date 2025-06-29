@@ -15,7 +15,7 @@ const Hero = () => {
       } else {
         clearInterval(typingInterval);
       }
-    }, 150);
+    }, 400); // Changed from 150ms to 400ms to slow down the animation
 
     return () => clearInterval(typingInterval);
   }, []);
@@ -64,7 +64,7 @@ const Hero = () => {
             <div className="relative">
               <div className="w-80 h-80 sm:w-96 sm:h-96 lg:w-[450px] lg:h-[450px] rounded-3xl overflow-hidden shadow-2xl shadow-blue-500/20 transform hover:scale-105 transition-all duration-700">
                 <img 
-                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop&crop=face" 
+                  src="/lovable-uploads/5bc2fc79-586f-4cc6-af21-0ad7c93a3b6d.png" 
                   alt="Ahmad Usman - Web Developer" 
                   className="w-full h-full object-cover"
                 />
